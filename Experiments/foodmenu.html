@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Flexbox Food Menu</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, sans-serif;
+      background: #f9f9f9;
+      color: #222;
+      padding: 20px;
+    }
+
+    /* 1. Alignment & Wrapping in Header */
+    header {
+      max-width: 1000px;
+      margin: 0 auto 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 12px;
+    }
+
+    nav {
+      display: flex;
+      gap: 8px;
+    }
+
+    nav button {
+      padding: 6px 14px;
+      border: 1px solid #ccc;
+      background: #fff;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+
+    /* 2. Wrapping & Spacing for the Menu Grid */
+    .menu {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    /* 3. Direction & Sizing for Each Card */
+    .card {
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 8px;
+      padding: 16px;
+      flex: 1 1 260px;          /* Sizing: grow, shrink, 260px base width */
+      display: flex;
+      flex-direction: column;   /* Direction: stack content vertically */
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    /* 4. Alignment for Title & Price */
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .price {
+      font-weight: bold;
+      color: #d9534f;
+    }
+
+    .card p {
+      font-size: 0.9rem;
+      color: #555;
+      line-height: 1.4;
+    }
+
+    .add-btn {
+      align-self: flex-end;     /* Aligns button to the right */
+      padding: 8px 16px;
+      background: #222;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Chai &amp; Snacks</h1>
+    <nav>
+      <button>All</button>
+      <button>Snacks</button>
+      <button>Drinks</button>
+    </nav>
+  </header>
+
+  <main class="menu">
+    <div class="card">
+      <div>
+        <div class="card-top">
+          <h3>Masala Chai</h3>
+          <span class="price">₹30</span>
+        </div>
+        <p>Freshly brewed Assam tea with crushed ginger and cardamom.</p>
+      </div>
+      <button class="add-btn">Add +</button>
+    </div>
+
+    <div class="card">
+      <div>
+        <div class="card-top">
+          <h3>Punjabi Samosa</h3>
+          <span class="price">₹40</span>
+        </div>
+        <p>Crispy pastry stuffed with spiced potatoes and green peas, served with mint chutney.</p>
+      </div>
+      <button class="add-btn">Add +</button>
+    </div>
+
+    <div class="card">
+      <div>
+        <div class="card-top">
+          <h3>Paneer Pakora</h3>
+          <span class="price">₹90</span>
+        </div>
+        <p>Soft cottage cheese fritters dipped in seasoned gram flour batter.</p>
+      </div>
+      <button class="add-btn">Add +</button>
+    </div>
+
+    <div class="card">
+      <div>
+        <div class="card-top">
+          <h3>Bun Maska</h3>
+          <span class="price">₹50</span>
+        </div>
+        <p>Warm toasted sweet bun generously layered with white butter.</p>
+      </div>
+      <button class="add-btn">Add +</button>
+    </div>
+  </main>
+
+</body>
+</html>

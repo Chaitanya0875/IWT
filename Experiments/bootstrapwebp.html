@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Bootstrap Layout</title>
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+</head>
+<body class="bg-light">
+
+  <!-- Navbar -->
+  <nav class="navbar bg-dark navbar-dark px-3">
+    <div class="container">
+      <span class="navbar-brand fw-bold">Kisan Bazaar</span>
+      <span class="text-white-50 small">Bootstrap Grid &amp; Utilities</span>
+    </div>
+  </nav>
+
+  <!-- Hero Banner -->
+  <header class="bg-success text-white py-5 text-center">
+    <div class="container">
+      <h1 class="fw-bold">Fresh Farm Produce</h1>
+      <p class="mb-3">Responsive layout built with Bootstrap columns and utility classes.</p>
+      <a href="#items" class="btn btn-light text-success fw-semibold">View Items</a>
+    </div>
+  </header>
+
+  <!-- Main Grid: 8 columns left + 4 columns right on medium/large screens -->
+  <main id="items" class="container my-5">
+    <div class="row g-4">
+
+      <!-- Left Column: Product Cards -->
+      <div class="col-12 col-md-8">
+        <div class="row g-3">
+          <div class="col-12 col-sm-6">
+            <div class="bg-white p-3 rounded shadow-sm h-100">
+              <div class="d-flex justify-content-between mb-2">
+                <h2 class="h6 fw-bold mb-0">Wheat Flour (5 kg)</h2>
+                <span class="fw-bold text-success">₹280</span>
+              </div>
+              <p class="small text-muted mb-0">Stone-milled whole grain atta.</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6">
+            <div class="bg-white p-3 rounded shadow-sm h-100">
+              <div class="d-flex justify-content-between mb-2">
+                <h2 class="h6 fw-bold mb-0">Mustard Oil (1 L)</h2>
+                <span class="fw-bold text-success">₹195</span>
+              </div>
+              <p class="small text-muted mb-0">Cold-pressed kachi ghani oil.</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6">
+            <div class="bg-white p-3 rounded shadow-sm h-100">
+              <div class="d-flex justify-content-between mb-2">
+                <h2 class="h6 fw-bold mb-0">Toor Dal (1 kg)</h2>
+                <span class="fw-bold text-success">₹165</span>
+              </div>
+              <p class="small text-muted mb-0">Unpolished naturally dried lentils.</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6">
+            <div class="bg-white p-3 rounded shadow-sm h-100">
+              <div class="d-flex justify-content-between mb-2">
+                <h2 class="h6 fw-bold mb-0">Forest Honey (500 g)</h2>
+                <span class="fw-bold text-success">₹320</span>
+              </div>
+              <p class="small text-muted mb-0">Raw multi-flora farm honey.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Sidebar -->
+      <aside class="col-12 col-md-4">
+        <div class="bg-white p-4 rounded shadow-sm">
+          <h2 class="h6 fw-bold mb-2">Grid Summary</h2>
+          <p class="small text-muted mb-2">
+            Uses <code>col-12</code> on phones, <code>col-sm-6</code> for 2-column cards, and an <code>8 + 4</code> split on tablets and desktops.
+          </p>
+          <button class="btn btn-dark btn-sm w-100">Order Now</button>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white-50 text-center py-3 small">
+    © 2026 Kisan Bazaar
+  </footer>
+
+</body>
+</html>

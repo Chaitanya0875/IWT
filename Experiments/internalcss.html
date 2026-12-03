@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Styling Demonstration</title>
+
+    <!-- 1. EXTERNAL CSS: Linked from a separate stylesheet file -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- 2. INTERNAL CSS: Written directly inside the <style> tag in <head> -->
+    <style>
+        /* === SELECTORS === */
+
+        /* Element Selector */
+        body {
+            /* Typography & Units (relative 'rem' and '%' units) */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 1rem;          /* 1rem = 16px default browser base */
+            line-height: 1.6;        /* Unitless line height for readability */
+            background-color: hsl(210, 20%, 98%); /* HSL Color Model */
+            color: #222222;          /* 6-digit Hexadecimal Color */
+        }
+
+        /* Class Selector (.) */
+        .page-header {
+            text-align: center;      /* Text Alignment */
+            padding: 2.5rem 1rem;    /* Relative padding (rem) */
+            background-color: #0d3b66; /* Hex color */
+            color: #ffffff;          /* Hex color */
+        }
+
+        /* ID Selector (#) */
+        #main-title {
+            font-size: 2.2rem;       /* Relative unit */
+            font-weight: 700;        /* Font weight (bold) */
+            text-transform: uppercase; /* Text Transform: Capitalize all letters */
+            letter-spacing: 2px;     /* Absolute unit (px) letter spacing */
+            margin: 0 0 0.5rem 0;
+        }
+
+        /* Descendant Selector (nav a) & Grouped Selectors */
+        .nav-bar a {
+            color: #f4d35e;
+            text-decoration: none;   /* Removes default underline */
+            font-weight: 600;
+            padding: 0.5em 1em;      /* Relative 'em' units based on font-size */
+            display: inline-block;
+        }
+
+        /* Pseudo-class Selector (:hover) */
+        .nav-bar a:hover {
+            text-decoration: underline;
+            color: #ffffff;
+        }
+
+        /* Grouped Selectors */
+        h2, h3 {
+            font-family: Georgia, 'Times New Roman', serif;
+            color: rgb(20, 40, 80);   /* RGB Color Model */
+            margin-top: 0;
+        }
+
+        /* Text Styling Class */
+        .highlight-text {
+            color: #e63946;          /* Hex Color */
+            font-style: italic;      /* Font Style */
+            text-decoration: underline wavy #e63946; /* Text Decoration */
+        }
+
+        .summary-caption {
+            font-size: 0.875rem;     /* 14px equivalent */
+            text-transform: capitalize;
+            color: rgba(50, 50, 50, 0.7); /* RGBA with 70% opacity */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="page-header">
+        <h1 id="main-title">Modern Web Styling</h1>
+        <p class="summary-caption">Demonstrating selectors, units, colors, and typography</p>
+        
+        <nav class="nav-bar">
+            <a href="#methods">CSS Methods</a>
+            <a href="#selectors">Selectors</a>
+            <a href="#colors-units">Colors & Units</a>
+        </nav>
+    </header>
+
+    <!-- Main Content Container (styled via external CSS class '.container') -->
+    <main class="container">
+
+        <!-- Section 1: Demonstrating the 3 CSS Methods -->
+        <section class="card" id="methods">
+            <h2>Three Methods of Applying CSS</h2>
+            <ol>
+                <li>
+                    <strong>External CSS:</strong> Loaded via <code>&lt;link rel="stylesheet" href="style.css"&gt;</code>. 
+                    Used for site-wide consistency and separation of concerns.
+                </li>
+                <li>
+                    <strong>Internal CSS:</strong> Placed in the <code>&lt;style&gt;</code> tag in the <code>&lt;head&gt;</code>. 
+                    Ideal for single-page unique rules.
+                </li>
+                <li>
+                    <!-- 3. INLINE CSS: Applied directly to the HTML tag using the style attribute -->
+                    <strong>Inline CSS:</strong> Applied directly on an element:
+                    <span style="color: darkgreen; font-weight: bold; background-color: #d4edda; padding: 2px 6px; border-radius: 4px;">
+                        style="color: darkgreen; font-weight: bold;"
+                    </span>
+                    (useful for quick testing or highest-specificity overrides).
+                </li>
+            </ol>
+        </section>
+
+        <!-- Section 2: Colors and Units Demonstration -->
+        <section class="card" id="colors-units">
+            <h2>Colors and CSS Units</h2>
+            <p>CSS provides multiple ways to specify colors and measurement units:</p>
+
+            <!-- Color Palette Demonstrations using Inline & Class Styles -->
+            <div class="color-grid">
+                <!-- Named Color -->
+                <div class="color-box" style="background-color: tomato; color: white;">
+                    <strong>Named</strong><br>tomato
+                </div>
+                <!-- Hex Color -->
+                <div class="color-box" style="background-color: #0077b6; color: white;">
+                    <strong>Hex</strong><br>#0077b6
+                </div>
+                <!-- RGB Color -->
+                <div class="color-box" style="background-color: rgb(46, 139, 87); color: white;">
+                    <strong>RGB</strong><br>rgb(46, 139, 87)
+                </div>
+                <!-- HSL Color -->
+                <div class="color-box" style="background-color: hsl(280, 60%, 45%); color: white;">
+                    <strong>HSL</strong><br>hsl(280, 60%, 45%)
+                </div>
+            </div>
+
+            <h3>Units in Practice</h3>
+            <ul>
+                <li><strong>Absolute Units (px):</strong> Fixed sizes such as borders (e.g., <code>border: 1px solid #ccc;</code>).</li>
+                <li><strong>Relative Units (rem, em, %):</strong> Scalable sizes where <code>rem</code> scales with root font size, <code>em</code> scales with parent font size, and <code>%</code> scales with parent dimensions.</li>
+            </ul>
+        </section>
+
+        <!-- Section 3: Typography & Text Styling -->
+        <section class="card" id="typography">
+            <h2>Typography & Text Styling</h2>
+            <p>
+                Typography controls how written content feels. You can control 
+                <span class="highlight-text">emphasis with text decorations</span>, 
+                adjust line spacing for legibility, and alter casing dynamically.
+            </p>
+            
+            <!-- Direct Inline CSS example overriding internal and external text styling -->
+            <p style="text-align: right; letter-spacing: 1.5px; text-transform: uppercase; font-size: 0.85rem; color: #555555;">
+                Styled with inline CSS: right-aligned, spaced, and uppercase.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="page-footer">
+        <p>&copy; 2026 Web Technologies Lab | Chitkara University</p>
+    </footer>
+
+</body>
+</html>

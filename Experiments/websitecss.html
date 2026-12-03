@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Short Motion Page</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 2rem 1rem;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+    }
+
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #38bdf8;
+      color: #0f172a;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    .btn {
+      margin-top: 1rem;
+      padding: 0.7rem 1.4rem;
+      border: 0;
+      border-radius: 8px;
+      background: #f97316;
+      color: #fff;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .btn:hover {
+      background: #ea580c;
+      transform: translateY(-2px) scale(1.03);
+    }
+
+    .grid {
+      max-width: 820px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      background: #1e293b;
+      border-radius: 12px;
+      overflow: hidden;
+      animation: rise 0.5s ease both;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    .img-wrap {
+      height: 140px;
+      overflow: hidden;
+    }
+
+    .img-wrap svg {
+      width: 100%;
+      height: 100%;
+      transition: transform 0.35s ease;
+    }
+
+    .card:hover .img-wrap svg {
+      transform: scale(1.1) rotate(2deg);
+    }
+
+    .card-body {
+      padding: 1rem;
+    }
+
+    .card-body p {
+      color: #94a3b8;
+      font-size: 0.9rem;
+      margin-top: 0.35rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <span class="badge">CSS Motion</span>
+    <h1>Transforms, Transitions &amp; Keyframes</h1>
+    <button class="btn">Get Started</button>
+  </header>
+
+  <main class="grid">
+    <article class="card">
+      <div class="img-wrap">
+        <svg viewBox="0 0 300 140" role="img" aria-label="Sunset circle">
+          <rect width="300" height="140" fill="#172554" />
+          <circle cx="150" cy="70" r="40" fill="#f97316" />
+        </svg>
+      </div>
+      <div class="card-body">
+        <h2>Scale &amp; Rotate</h2>
+        <p>Hover to zoom and tilt the graphic inside its frame.</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="img-wrap">
+        <svg viewBox="0 0 300 140" role="img" aria-label="Geometric triangle">
+          <rect width="300" height="140" fill="#1e1b4b" />
+          <polygon points="150,25 220,115 80,115" fill="#38bdf8" />
+        </svg>
+      </div>
+      <div class="card-body">
+        <h2>Lift &amp; Shadow</h2>
+        <p>Smooth hover transitions elevate the card cleanly.</p>
+      </div>
+    </article>
+  </main>
+</body>
+</html>

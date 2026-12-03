@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Responsive News Portal</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: 16px; /* Base size for rem units */
+    }
+
+    body {
+      font-family: system-ui, sans-serif;
+      background: #f4f4f4;
+      color: #222;
+      line-height: 1.5;
+    }
+
+    /* Header uses viewport width (vw) and relative padding (rem) */
+    header {
+      background: #b91c1c;
+      color: #fff;
+      padding: 1rem 5vw;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 1em; /* Relative to link font-size */
+      font-size: 0.95rem;
+    }
+
+    /* Main wrapper uses % width and rem max-width */
+    main {
+      width: 90%;
+      max-width: 70rem;
+      margin: 1.5rem auto;
+    }
+
+    /* Hero section uses viewport height (vh) and width (vw) */
+    .hero {
+      background: #1e293b;
+      color: #fff;
+      padding: 4vw;
+      min-height: 35vh;
+      border-radius: 0.5rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+    }
+
+    .hero h2 {
+      font-size: 1.6rem;
+      margin-bottom: 0.5rem;
+    }
+
+    /* Mobile-first: 1 column layout by default */
+    .content {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    .articles {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+
+    .card, aside {
+      background: #fff;
+      padding: 1.25rem;
+      border-radius: 0.5rem;
+      border: 1px solid #ddd;
+    }
+
+    .card h3 {
+      margin-bottom: 0.5rem;
+      font-size: 1.15rem;
+    }
+
+    aside h3 {
+      margin-bottom: 0.75rem;
+      color: #b91c1c;
+    }
+
+    aside ul {
+      padding-left: 1.2rem;
+    }
+
+    aside li {
+      margin-bottom: 0.5rem;
+    }
+
+    /* Breakpoint 1: Tablet (768px / 48rem) */
+    @media (min-width: 48rem) {
+      .articles {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .hero h2 {
+        font-size: 2rem;
+      }
+    }
+
+    /* Breakpoint 2: Desktop (1024px / 64rem) */
+    @media (min-width: 64rem) {
+      html {
+        font-size: 17px; /* Slightly scales up all rem units */
+      }
+
+      .content {
+        grid-template-columns: 2.5fr 1fr; /* Main news + sidebar */
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Daily News</h1>
+    <nav>
+      <a href="#">India</a>
+      <a href="#">Business</a>
+      <a href="#">Tech</a>
+      <a href="#">Sports</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>High-Speed Rail Corridor Connects New Regional Hubs</h2>
+      <p>Trial runs begin ahead of commercial launch, cutting daily travel times in half.</p>
+    </section>
+
+    <div class="content">
+      <section class="articles">
+        <article class="card">
+          <h3>Monsoon Forecast Gets Local Upgrades</h3>
+          <p>New weather models provide earlier district-level rainfall alerts for farmers.</p>
+        </article>
+
+        <article class="card">
+          <h3>Solar Microgrids Expand to Public Libraries</h3>
+          <p>Rooftop panels and battery storage keep community centres powered all day.</p>
+        </article>
+
+        <article class="card">
+          <h3>UPI Adds New Cross-Border Payment Links</h3>
+          <p>Travellers can now scan local QR codes directly from Indian banking apps.</p>
+        </article>
+
+        <article class="card">
+          <h3>National Athletics Trials Spotlight Young Talent</h3>
+          <p>Emerging sprinters set new personal records during weekend qualifiers.</p>
+        </article>
+      </section>
+
+      <aside>
+        <h3>Trending</h3>
+        <ul>
+          <li>Metro extensions ease peak traffic</li>
+          <li>EV charging hubs open on highways</li>
+          <li>Digital health records reach clinics</li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+
+</body>
+</html>

@@ -1,0 +1,506 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Portal | Chitkara University</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f9;
+            color: #333333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #0b3c5d;
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+
+        header p {
+            margin: 5px 0 0;
+            font-size: 14px;
+            color: #cbd5e1;
+        }
+
+        main {
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+
+        form {
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 4px;
+            border-top: 5px solid #0b3c5d;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #0b3c5d;
+            font-size: 18px;
+            margin-top: 0;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #cbd5e1;
+            padding-bottom: 5px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+            color: #1d2731;
+        }
+
+        input[type="text"],
+        input[type="password"],
+        select {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #cbd5e1;
+            border-radius: 4px;
+            box-sizing: border-box;
+            font-size: 14px;
+        }
+
+        .inline-label {
+            display: inline;
+            font-weight: normal;
+            margin-right: 15px;
+        }
+
+        .button-group {
+            margin-top: 15px;
+            text-align: right;
+        }
+
+        input[type="submit"] {
+            padding: 10px 20px;
+            font-size: 14px;
+            font-weight: bold;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            background-color: #0b3c5d;
+            color: #ffffff;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #1d2731;
+        }
+
+        footer {
+            background-color: #0b3c5d;
+            color: #ffffff;
+            text-align: center;
+            padding: 15px;
+            font-size: 13px;
+            margin-top: 30px;
+        }
+
+        footer p {
+            margin: 4px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Online Student Registration</h1>
+        <p>Chitkara University Institute of Engineering & Technology (CUIET)</p>
+    </header>
+
+    <main>
+        <form action="#" method="POST">
+            
+            <h2>Personal Information</h2>
+            
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Gender</label>
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male" class="inline-label">Male</label>
+                
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female" class="inline-label">Female</label>
+            </div>
+
+            <h2>Academic Details</h2>
+
+            <div class="form-group">
+                <label for="course">Select Course Specialization</label>
+                <select id="course" name="course" required>
+                    <option value="">Choose an option</option>
+                    <option value="cse">B.E. Computer Science & Engineering</option>
+                    <option value="aiml">B.E. CSE (Artificial Intelligence & ML)</option>
+                    <option value="fsd">B.E. CSE (Full Stack Web Development)</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Areas of Interest</label>
+                <input type="checkbox" id="web" name="interest" value="web">
+                <label for="web" class="inline-label">Web Development</label>
+                
+                <input type="checkbox" id="ml" name="interest" value="ml">
+                <label for="ml" class="inline-label">Machine Learning</label>
+            </div>
+
+            <h2>Account Settings</h2>
+
+            <div class="form-group">
+                <label for="pass">Choose Password</label>
+                <input type="password" id="pass" name="pass" required>
+            </div>
+
+            <div class="button-group">
+                <input type="submit" value="Submit Registration">
+            </div>
+
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; Chitkara University | Admission Cell, CUIET</p>
+        <p>Submitted by: <strong>Chaitanya Mehta</strong> | Roll No: <strong>2610990875</strong></p>
+    </footer>
+
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Portal | Chitkara University</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f9;
+            color: #333333;
+            line-height: 1.6;
+        }
+  
+        header {
+            background-color: #0b3c5d;
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+        }
+  
+        header h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+  
+        header p {
+            margin: 5px 0 0;
+            font-size: 14px;
+            color: #cbd5e1;
+        }
+  
+        main {
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+  
+        form {
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 4px;
+            border-top: 5px solid #0b3c5d;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+  
+        h2 {
+            color: #0b3c5d;
+            font-size: 18px;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #cbd5e1;
+            padding-bottom: 5px;
+        }
+
+        h2:first-of-type {
+            margin-top: 0;
+        }
+  
+        .form-group {
+            margin-bottom: 15px;
+        }
+  
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+            color: #1d2731;
+        }
+  
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="date"],
+        input[type="number"],
+        input[type="password"],
+        select {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #cbd5e1;
+            border-radius: 4px;
+            box-sizing: border-box;
+            font-size: 14px;
+        }
+
+        /* Subtle styling to help users recognize required fields */
+        label::after {
+            content: " *";
+            color: #e11d48;
+        }
+
+        /* Exceptions for non-required fields */
+        .no-require label::after {
+            content: "";
+        }
+  
+        .inline-label {
+            display: inline;
+            font-weight: normal;
+            margin-right: 15px;
+        }
+
+        .inline-label::after {
+            content: "" !important; /* Remove red asterisk from radio/checkbox text labels */
+        }
+
+        .form-help {
+            display: block;
+            font-size: 11px;
+            color: #64748b;
+            margin-top: 3px;
+        }
+  
+        .button-group {
+            margin-top: 25px;
+            text-align: right;
+        }
+  
+        input[type="submit"] {
+            padding: 10px 20px;
+            font-size: 14px;
+            font-weight: bold;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            background-color: #0b3c5d;
+            color: #ffffff;
+            transition: background-color 0.2s ease;
+        }
+  
+        input[type="submit"]:hover {
+            background-color: #1d2731;
+        }
+  
+        footer {
+            background-color: #0b3c5d;
+            color: #ffffff;
+            text-align: center;
+            padding: 15px;
+            font-size: 13px;
+            margin-top: 30px;
+        }
+  
+        footer p {
+            margin: 4px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Online Student Registration</h1>
+        <p>Chitkara University Institute of Engineering & Technology (CUIET)</p>
+    </header>
+  
+    <main>
+        <form action="#" method="POST">
+            
+            <h2>Personal Information</h2>
+            
+            <!-- Full Name Validation: 3-50 letters and spaces only -->
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input 
+                    type="text" 
+                    id="name" 
+                    name="name" 
+                    required 
+                    minlength="3" 
+                    maxlength="50"
+                    pattern="^[A-Za-z\s]+$"
+                    title="Name should only contain letters and spaces (min 3, max 50 characters)."
+                    placeholder="Enter your full name"
+                >
+            </div>
+
+            <!-- Email Validation: Enforces standard email structure -->
+            <div class="form-group">
+                <label for="email">Student Email Address</label>
+                <input 
+                    type="email" 
+                    id="email" 
+                    name="email" 
+                    required 
+                    placeholder="example@chitkara.edu.in"
+                    title="Please enter a valid email address."
+                >
+                <span class="form-help">University or official personal email address.</span>
+            </div>
+
+            <!-- Phone Validation: Validates Indian 10-digit format starting with 6-9 -->
+            <div class="form-group">
+                <label for="phone">Mobile Number</label>
+                <input 
+                    type="tel" 
+                    id="phone" 
+                    name="phone" 
+                    required 
+                    pattern="^[6-9]\d{9}$"
+                    title="Please enter a valid 10-digit Indian mobile number starting with 6, 7, 8, or 9."
+                    placeholder="e.g. 9876543210"
+                >
+            </div>
+
+            <!-- Date of Birth Validation: Ensures student is age 16 to 40 (computed bounds) -->
+            <div class="form-group">
+                <label for="dob">Date of Birth</label>
+                <input 
+                    type="date" 
+                    id="dob" 
+                    name="dob" 
+                    required
+                    min="1986-01-01" 
+                    max="2010-12-31"
+                    title="Date of birth must be between 1986 and 2010."
+                >
+            </div>
+  
+            <!-- Gender Validation: At least one selection required -->
+            <div class="form-group">
+                <label>Gender</label>
+                <input type="radio" id="male" name="gender" value="male" required>
+                <label for="male" class="inline-label">Male</label>
+                
+                <input type="radio" id="female" name="gender" value="female" required>
+                <label for="female" class="inline-label">Female</label>
+            </div>
+  
+            <h2>Academic Details</h2>
+
+            <!-- Roll Number Validation: Exact 10-digit numeric student ID -->
+            <div class="form-group">
+                <label for="rollno">University Roll Number</label>
+                <input 
+                    type="text" 
+                    id="rollno" 
+                    name="rollno" 
+                    required 
+                    pattern="^\d{10}$"
+                    title="Your roll number must be exactly 10 digits (e.g. 2610990875)."
+                    placeholder="e.g. 2610990875"
+                >
+            </div>
+  
+            <!-- Course Selection: Empty placeholder value triggers validation -->
+            <div class="form-group">
+                <label for="course">Select Course Specialization</label>
+                <select id="course" name="course" required>
+                    <option value="">Choose an option</option>
+                    <option value="cse">B.E. Computer Science & Engineering</option>
+                    <option value="aiml">B.E. CSE (Artificial Intelligence & ML)</option>
+                    <option value="fsd">B.E. CSE (Full Stack Web Development)</option>
+                </select>
+            </div>
+
+            <!-- Graduation Year Validation: Numbers from 2026 to 2032 -->
+            <div class="form-group">
+                <label for="grad_year">Expected Graduation Year</label>
+                <input 
+                    type="number" 
+                    id="grad_year" 
+                    name="grad_year" 
+                    required 
+                    min="2026" 
+                    max="2032"
+                    step="1"
+                    placeholder="YYYY"
+                    title="Enter a year between 2026 and 2032."
+                >
+            </div>
+  
+            <!-- Optional Checkboxes: Standard optional group -->
+            <div class="form-group no-require">
+                <label>Areas of Interest</label>
+                <input type="checkbox" id="web" name="interest" value="web">
+                <label for="web" class="inline-label">Web Development</label>
+                
+                <input type="checkbox" id="ml" name="interest" value="ml">
+                <label for="ml" class="inline-label">Machine Learning</label>
+            </div>
+  
+            <h2>Account Settings</h2>
+  
+            <!-- Password Validation: Strong structural criteria enforced natively -->
+            <div class="form-group">
+                <label for="pass">Choose Password</label>
+                <input 
+                    type="password" 
+                    id="pass" 
+                    name="pass" 
+                    required
+                    minlength="8"
+                    maxlength="20"
+                    pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,20}$"
+                    title="Password must be between 8 and 20 characters, containing at least one uppercase letter, one lowercase letter, one number, and one special character (@, $, !, %, *, ?, or &)."
+                    placeholder="Enter secure password"
+                >
+                <span class="form-help">Must contain 8-20 characters, including A, a, 1, and a symbol.</span>
+            </div>
+  
+            <div class="button-group">
+                <input type="submit" value="Submit Registration">
+            </div>
+  
+        </form>
+    </main>
+  
+    <footer>
+        <p>&copy; Chitkara University | Admission Cell, CUIET</p>
+        <p>Submitted by: <strong>Chaitanya Mehta</strong> | Roll No: <strong>2610990875</strong></p>
+    </footer>
+  
+</body>
+</html>
+

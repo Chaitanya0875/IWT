@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Page</title>
+    <style>
+        /* Basic keyboard focus ring */
+        a:focus, button:focus, input:focus, select:focus, textarea:focus {
+            outline: 3px solid blue;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Semantic Header with alt text image -->
+    <header>
+        <h1>Student Portal</h1>
+        <img src="student.jpg" alt="Photo of student Chaitanya" width="100" height="100">
+        <p>Student Name: Chaitanya</p>
+    </header>
+
+    <!-- Keyboard-friendly Navigation -->
+    <nav>
+        <a href="#info">Info</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Semantic Main Content -->
+    <main>
+
+        <section id="info">
+            <h2>About</h2>
+            <p>Branch: Computer Science Engineering</p>
+            <p>Attendance: 85%</p>
+        </section>
+
+        <section id="courses">
+            <h2>Courses</h2>
+            <ul>
+                <li>Web Development</li>
+                <li>Data Structures</li>
+            </ul>
+        </section>
+
+        <!-- Accessible Form Controls with Meaningful Labels -->
+        <section id="contact">
+            <h2>Support Form</h2>
+            <form action="#" method="post">
+                <p>
+                    <label for="topic">Topic:</label><br>
+                    <select id="topic" name="topic" required>
+                        <option value="">Choose one</option>
+                        <option value="attendance">Attendance</option>
+                        <option value="exam">Exam</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="name">Your Name:</label><br>
+                    <input type="text" id="name" name="name" required>
+                </p>
+
+                <p>
+                    <label for="msg">Message:</label><br>
+                    <textarea id="msg" name="msg" rows="4" required></textarea>
+                </p>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Semantic Footer -->
+    <footer>
+        <p>&copy; Chitkara University</p>
+    </footer>
+
+</body>
+</html>
+
