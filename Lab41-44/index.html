@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Makes the webpage fit properly on mobile screens -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechFest 2026 | College Event</title>
+
+  <!-- Internal CSS inside HTML -->
+  <style>
+    /* Basic Reset so all browsers start with the same spacing */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f9;
+      color: #222222;
+      line-height: 1.6;
+    }
+
+   /* Keeps content centered with clean margins */
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+   /* Makes all images and videos shrink automatically on small screens */
+    img, video {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 8px;
+    }
+
+    /* Header & Navbar */
+    header {
+      background-color: #1e293b;
+      color: #ffffff;
+      padding: 15px 0;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      margin-left: 15px;
+      font-size: 16px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      padding: 40px 0;
+    }
+    .hero-text, .hero-image {
+      flex: 1;
+    }
+
+    .hero-text h1 {
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .hero-text p {
+      margin-bottom: 20px;
+      color: #555555;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #2563eb;
+      color: #ffffff;
+      padding: 12px 20px;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+
+   /* Event Cards */
+    .section {
+      padding: 30px 0;
+    }
+
+    .section h2 {
+      margin-bottom: 20px;
+    }
+
+    .cards {
+      display: flex;
+      gap: 20px;
+    }
+
+    .card {
+      background-color: #ffffff;
+      padding: 15px;
+      border-radius: 8px;
+      flex: 1;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+    .card h3 {
+      margin: 12px 0 8px;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #1e293b;
+      color: #ffffff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    /* Responsive Media Query for Mobile Phones */
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        gap: 10px;
+      }
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .cards {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header>
+    <div class="container navbar">
+      <h2 class="logo">TechFest 2026</h2>
+      <nav>
+        <a href="#events">Events</a>
+        <a href="#video">Promo</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero / Banner Section -->
+  <section class="hero container">
+    <div class="hero-text">
+      <h1>Welcome to TechFest 2026</h1>
+      <p>Join our annual college fest with coding battles, gaming tournaments, and tech workshops.</p>
+      <a href="#events" class="btn">Explore Events</a>
+    </div>
+
+    <div class="hero-image">
+      <!-- width & height prevent layout shift while the image loads -->
+      <img src="images/banner.webp" alt="College TechFest Stage" width="600" height="400">
+    </div>
+  </section>
+
+  <!-- Events Cards Section -->
+  <section id="events" class="container section">
+    <h2>Main Events</h2>
+    <div class="cards">
+
+      <div class="card">
+        <!-- loading="lazy" loads below-the-fold images only when scrolling down -->
+        <img src="images/coding.webp" alt="Coding Competition" width="400" height="250" loading="lazy">
+        <h3>Code Rush</h3>
+        <p>A 3-hour C and Python problem-solving contest for all branches.</p>
+      </div>
+
+   <div class="card">
+        <img src="images/gaming.webp" alt="E-Sports Tournament" width="400" height="250" loading="lazy">
+        <h3>Campus Gaming</h3>
+        <p>Compete in squad matches and win exciting cash prizes.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Video Section -->
+  <section id="video" class="container section">
+    <h2>Event Teaser</h2>
+    <!-- preload="none" stops the heavy video from slowing down initial page load -->
+    <video controls preload="none" poster="images/banner.webp">
+      <source src="images/promo.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <p>Organized by Computer Science Department &bull; Main Auditorium</p>
+  </footer>
+
+</body>
+</html>

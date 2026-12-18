@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechFest 2026 | College Event</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f9;
+      color: #1e293b;
+      line-height: 1.6;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    img, video {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 8px;
+    }
+
+    a:focus-visible,
+    video:focus-visible {
+      outline: 3px solid #2563eb;
+      outline-offset: 2px;
+    }
+
+    header {
+      background-color: #1e293b;
+      color: #ffffff;
+      padding: 15px 0;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      margin-left: 15px;
+      font-size: 16px;
+      padding: 6px 8px;
+      display: inline-block;
+    }
+
+    nav a:hover,
+    nav a:focus-visible {
+      text-decoration: underline;
+    }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      padding: 40px 0;
+    }
+
+    .hero-text,
+    .hero-image {
+      flex: 1;
+    }
+
+    .hero-text h1 {
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .hero-text p {
+      margin-bottom: 20px;
+      color: #334155;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #1d4ed8;
+      color: #ffffff;
+      padding: 12px 20px;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    .btn:hover,
+    .btn:focus-visible {
+      background-color: #1e40af;
+    }
+
+    .section {
+      padding: 30px 0;
+    }
+
+    .section h2 {
+      margin-bottom: 20px;
+    }
+
+    .cards {
+      display: flex;
+      gap: 20px;
+    }
+
+    .card {
+      background-color: #ffffff;
+      padding: 15px;
+      border-radius: 8px;
+      flex: 1;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .card h3 {
+      margin: 12px 0 8px;
+    }
+
+    .card p {
+      color: #334155;
+    }
+
+    .info-box {
+      background-color: #ffffff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      color: #334155;
+    }
+
+    footer {
+      background-color: #1e293b;
+      color: #ffffff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      nav a {
+        margin-left: 0;
+        margin-right: 10px;
+      }
+
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .cards {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container navbar">
+      <h2 class="logo">TechFest 2026</h2>
+      <nav aria-label="Main navigation">
+        <a href="#events">Events</a>
+        <a href="#video">Promo</a>
+        <a href="#register">Register</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-text">
+        <h1>Welcome to TechFest 2026</h1>
+        <p>Registrations are now open. Join our annual college fest with coding contests, gaming matches, and hands-on workshops.</p>
+        <a href="#register" class="btn">Register Now</a>
+      </div>
+
+      <div class="hero-image">
+        <img src="images/banner.webp" alt="College TechFest Stage" width="600" height="400">
+      </div>
+    </section>
+
+    <section id="events" class="container section">
+      <h2>Main Events</h2>
+      <div class="cards">
+
+        <div class="card">
+          <img src="images/coding.webp" alt="Students participating in coding competition" width="400" height="250" loading="lazy">
+          <h3>Code Rush</h3>
+          <p>A 3-hour C and Python problem-solving contest for first-year and all-branch students.</p>
+        </div>
+
+        <div class="card">
+          <img src="images/gaming.webp" alt="Students playing in campus gaming tournament" width="400" height="250" loading="lazy">
+          <h3>Campus Gaming</h3>
+          <p>Compete in squad matches on campus and win certificates and prizes.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="video" class="container section">
+      <h2>Event Teaser</h2>
+      <video controls preload="none" poster="images/banner.webp">
+        <source src="images/promo.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </section>
+
+    <section id="register" class="container section">
+      <h2>Registration Details</h2>
+      <div class="info-box">
+        <p>Entries are open at the Computer Science Lab desk and college notice portal. Bring your student ID card on event day.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <p>Organized by Computer Science Department &bull; Main Auditorium &bull; techfest@college.edu</p>
+  </footer>
+
+</body>
+</html>

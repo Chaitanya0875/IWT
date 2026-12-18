@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            color: #333;
+        }
+
+        /* Keyboard-friendly focus indication */
+        a:focus, button:focus, input:focus, select:focus, textarea:focus {
+            outline: 3px solid #0056b3;
+            outline-offset: 2px;
+        }
+
+        header, nav, main, footer {
+            margin-bottom: 20px;
+        }
+
+   nav a {
+            margin-right: 15px;
+            color: #0056b3;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        .profile-img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: block;
+            margin: 10px 0;
+        }
+
+        .form-group {
+            margin-bottom: 12px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 4px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            max-width: 400px;
+            padding: 8px;
+            border: 1px solid #767676;
+            border-radius: 4px;
+            display: block;
+        }
+
+        button {
+            padding: 8px 16px;
+            background-color: #0056b3;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. Semantic Header with Image Alternative Text -->
+    <header>
+        <h1>Student Portal</h1>
+        <img class="profile-img"
+             src="https://placehold.co/80x80/0056b3/ffffff?text=User"
+             alt="Profile photo of Chaitanya Mehta">
+<p>Welcome, <strong>Chaitanya Mehta</strong> (Computer Science Engineering)</p>
+    </header>
+
+    <!-- 2. Keyboard-Friendly Navigation -->
+    <nav aria-label="Main Navigation">
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#support">Support</a>
+    </nav>
+
+    <!-- 3. Semantic Main Content Area -->
+    <main>
+
+        <section id="about">
+            <h2>Student Overview</h2>
+            <p>Attendance: <strong>88.5%</strong> | Status: Active | Semester: 4</p>
+        </section>
+
+        <section id="courses">
+            <h2>Registered Courses</h2>
+            <ul>
+                <li>Web Technologies (HTML5 &amp; CSS)</li>
+                <li>Data Structures &amp; Algorithms</li>
+                <li>Computer Networks</li>
+            </ul>
+        </section>
+
+        <!-- 4. Accessible Form Controls with Meaningful Labels -->
+        <section id="support">
+            <h2>Student Support Form</h2>
+            <form action="#" method="POST">
+
+                <div class="form-group">
+                    <label for="topic">Query Topic</label>
+                    <select id="topic" name="topic" required>
+                        <option value="">-- Select a topic --</option>
+                        <option value="attendance">Attendance Issue</option>
+                        <option value="course">Course Registration</option>
+                        <option value="portal">Technical Support</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" placeholder="Enter query subject" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="details">Details</label>
+                    <textarea id="details" name="details" rows="4" placeholder="Describe your issue" required></textarea>
+                </div>
+
+                <button type="submit">Submit Request</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- 5. Semantic Footer -->
+    <footer>
+        <hr>
+        <p>&copy; 2026 Chitkara University | Student Portal</p>
+    </footer>
+
+</body>
+</html>
